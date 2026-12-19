@@ -1,0 +1,20 @@
+# Node / TypeScript
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.turbo/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# Entorno y editores
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
